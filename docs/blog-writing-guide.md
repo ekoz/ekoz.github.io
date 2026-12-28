@@ -26,7 +26,20 @@ banner:
 - `author` 统一写 `eko.zhan`。
 - `categories` 沿用 `Summary`（除非有新的分类需求）。
 - `tags` 用小写英文短词，如 `ffmpeg`、`windows`、`ai`、`charger`、`health`。
-- 无图片文章的 banner 配置与 `_posts/2022-05-25-ffmpeg.md` 保持一致：`image: ./assets/images/banners/blank.jpg`、`opacity: 0.8`；有配图时可换成 `banner-1.jpg` 等本地图片。
+- `banner` 为必填项，见下方「封面图（banner）规则」。
+
+## 封面图（banner）规则
+
+- 所有文章（无论是否有正文图片）的 front matter 都必须包含 `banner` 配置，不得省略。
+- 默认配置与 `_posts/2022-05-25-ffmpeg.md` 保持一致：
+
+  ```yaml
+  banner:
+    image: ./assets/images/banners/blank.jpg
+    opacity: 0.8
+  ```
+
+- 只有文章有专属封面图时，才把 `image` 换成 `assets/images/banners/` 下已存在的本地图片（如 `banner-1.jpg`），`opacity` 保持 `0.8`；不得引用外链图片或不存在的文件路径。
 
 ## 正文风格
 

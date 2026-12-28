@@ -4,6 +4,9 @@ title: 文生图基座模型选型指南：类型、硬件与精度格式
 author: eko.zhan
 categories: Summary
 tags: ai
+banner:
+  image: ./assets/images/banners/blank.jpg
+  opacity: 0.8
 ---
 
 > 从「有哪些模型」到「我的显卡能跑哪个」，一篇文章讲清文生图基座模型的分类方式、代表模型、硬件门槛，以及 FP16 / FP8 这些参数到底意味着什么。
