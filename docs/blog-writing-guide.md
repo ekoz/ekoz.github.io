@@ -17,13 +17,16 @@ title: 文章标题
 author: eko.zhan
 categories: Summary
 tags: xxx
+banner:
+  image: ./assets/images/banners/blank.jpg
+  opacity: 0.8
 ---
 ```
 
 - `author` 统一写 `eko.zhan`。
 - `categories` 沿用 `Summary`（除非有新的分类需求）。
 - `tags` 用小写英文短词，如 `ffmpeg`、`windows`、`ai`、`charger`、`health`。
-- banner 可省略，不要引用不存在的 `./assets/images/banners/blank.jpg`；如需 banner，使用 `assets/images/banners/` 下已存在的本地图片。
+- 无图片文章的 banner 配置与 `_posts/2022-05-25-ffmpeg.md` 保持一致：`image: ./assets/images/banners/blank.jpg`、`opacity: 0.8`；有配图时可换成 `banner-1.jpg` 等本地图片。
 
 ## 正文风格
 
