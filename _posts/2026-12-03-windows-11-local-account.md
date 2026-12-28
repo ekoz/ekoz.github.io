@@ -5,7 +5,7 @@ author: eko.zhan
 categories: Summary
 tags: windows
 banner:
-  image: ./assets/images/banners/banner-1.jpg
+  image: ./assets/images/banners/blank.jpg
   opacity: 0.8
 ---
 
