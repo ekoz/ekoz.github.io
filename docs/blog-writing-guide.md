@@ -69,4 +69,5 @@ banner:
 - 无图片风格参考：`_posts/2022-05-25-ffmpeg.md`
 - 无图片 + 宽表格拆分示例：`_posts/2026-12-28-hypertension-medication.md`
 - 有图/含表格文章参考：`_posts/2026-12-23-t2i-base-models.md`
+- 有图 + 表格文章参考：`_posts/2026-12-28-ebike-voltage.md`
 - 自定义样式文章参考：`_posts/2026-12-10-charging-compat.md`
