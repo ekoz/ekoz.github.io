@@ -6,7 +6,7 @@ categories: Summary
 tags: charger
 custom_css: /assets/css/charging-compat.css
 banner:
-  image: ./assets/images/banners/banner-1.jpg
+  image: ./assets/images/banners/blank.jpg
   opacity: 0.8
 ---
 

@@ -4,6 +4,9 @@ title: 痛风与尿酸
 author: eko.zhan
 categories: Summary
 tags: health
+banner:
+  image: ./assets/images/banners/blank.jpg
+  opacity: 0.8
 ---
 
 ## 痛风产生原理
